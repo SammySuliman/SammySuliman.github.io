@@ -73,7 +73,7 @@ window.PORTFOLIO_DATA = {
       "id": "ntt",
       "title": "NTT ASIC",
       "category": "ASIC / RTL",
-      "description": "Designing a fully-functioning custom hardware to efficiently perform the Number Theoretic Transform for use in accelerating implementation of cryptographic protocols such as Kyber.",
+      "description": "Designed fully functioning custom hardware to efficiently perform the Number Theoretic Transform for use in accelerating the implementation of cryptographic protocols such as Kyber.",
       "image": "assets/ntt-asic-layout.png",
       "modalMedia": [
         {
