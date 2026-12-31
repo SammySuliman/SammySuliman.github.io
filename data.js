@@ -47,7 +47,7 @@ window.PORTFOLIO_DATA = {
       "id": "beamhear",
       "title": "BeamHear",
       "category": "Embedded DSP",
-      "description": "Designed an STM32-based assistive listening device that streams audio and applies real-time DSP to improve speech clarity.\n\nSince the beamforming capabilities of a STM32 MCU with only 2 microphones is limited, I am now working on developing a custom PCB solution that can more accurately eliminate background audio and isolate individual speech tracks. Stay tuned.",
+      "description": "Designed an STM32-based assistive listening device that streams audio and applies real-time DSP to improve speech clarity.\n\nI began a single board solution using only the 2 onboard MEMS microphones, spaced 21mm apart, using a single sample delay-and-sum beamformer. I then expanded the project to use 4 microphones across 2 different STM32 boards, transmitting audio frames from the transmitter board to the receiver board via SPI, before applying GCC-PHAT to localize DoA and beamforming to strengthen primary source audio.",
       "image": "assets/beamhear-project.jpg",
       "modalMedia": [
         {
