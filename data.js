@@ -164,7 +164,7 @@ window.PORTFOLIO_DATA = {
       "name": "Immersion.AI",
       "category": "AI Education",
       "language": "Python / mBART / AWS",
-      "description": "Developing a voice-based chatbot to immerse language learners in a second language through code-switching.\n\nSo far, I have successfully fine-tuned an mBART model on a bilingual custom dataset and deployed on my AWS server, as well as developed the eventual user interface. This project is on hold for now, but I look forward to resuming work on it shortly, once I have more avaliable time.",
+      "description": "Developing a voice-based chatbot to immerse language learners in a second language through code-switching.  So far, I have successfully fine-tuned an mBART model on a bilingual custom dataset and deployed on my AWS server, as well as developed the eventual user interface. This project is on hold for now, due to a change in my focus to physical AI-centric applications, but please contact me with the form below if you are interested in it!",
       "image": "assets/immersion-ai-thumbnail.png",
       "modalVideo": "assets/immersion-ai-video.mp4",
       "tech": [
