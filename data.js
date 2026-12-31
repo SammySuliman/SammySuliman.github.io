@@ -362,15 +362,6 @@ window.PORTFOLIO_DATA = {
       "url": "https://github.com/SammySuliman/mechatronics-projects/tree/assignment8",
       "status": "completed",
       "detail": "Uses a potentiometer to control a servo motor, mapping analog input position to servo angle for a basic mechatronic control interface."
-    },
-    {
-      "name": "PowerNap",
-      "description": "PowerNap is an adaptive, multi-peripheral power management and clock-gating subsystem designed and developed using the CogniChip hardware design platform.\n\nThe project demonstrates an end-to-end RTL design flow — from AI-assisted module generation to system-level simulation and synthesis — with a strong focus on reducing switching activity and dynamic power in SoC peripherals.\n\nAll modules were developed, integrated, simulated, and synthesized inside CogniChip, leveraging its OpenCOS-based simulation flow and Yosys-driven synthesis backend. Built for the CogniChip x NYU Tandon Spring 2026 hackathon event.",
-      "image": "assets/adaptive-power-control.png",
-      "language": "Hardware Design",
-      "url": "https://github.com/SammySuliman/Adaptive_Power_Control_for_SoC_Peripherals",
-      "status": "completed",
-      "detail": "PowerNap is an adaptive, multi-peripheral power management and clock-gating subsystem designed and developed using the CogniChip hardware design platform.\n\nThe project demonstrates an end-to-end RTL design flow — from AI-assisted module generation to system-level simulation and synthesis — with a strong focus on reducing switching activity and dynamic power in SoC peripherals.\n\nAll modules were developed, integrated, simulated, and synthesized inside CogniChip, leveraging its OpenCOS-based simulation flow and Yosys-driven synthesis backend. Built for the CogniChip x NYU Tandon Spring 2026 hackathon event."
     }
   ],
   "skills": [
@@ -516,11 +507,6 @@ window.PORTFOLIO_DATA = {
           "name": "Vitis & Vivado",
           "imageUrl": "assets/vitis-vivado-logo.png",
           "description": "For my zkPHIRE accelerator project and in designing an ASIC to perform the NTT, I use Vitis HLS to convert my C++ with pragmas into Verilog RTL, then Vivado to build the FPGA hardware from the RTL."
-        },
-        {
-          "name": "Yosys",
-          "imageUrl": "assets/yosys-logo.png",
-          "description": "After converting FPGA-synthesizable RTL to ASIC-compatible RTL for my part on the NTT ASIC team, I use Yosys to synthesize to gate-level for OpenLane to produce a GDSII file."
         }
       ]
     },
