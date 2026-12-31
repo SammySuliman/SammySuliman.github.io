@@ -75,12 +75,26 @@ window.PORTFOLIO_DATA = {
       "category": "ASIC / RTL",
       "description": "Designing a fully-functioning custom hardware to efficiently perform the Number Theoretic Transform for use in accelerating implementation of cryptographic protocols such as Kyber.",
       "image": "assets/ntt-asic-layout.png",
+      "modalMedia": [
+        {
+          "type": "image",
+          "src": "assets/ntt-asic-layout.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/ntt-asic-slide-2.png"
+        },
+        {
+          "type": "image",
+          "src": "assets/ntt-asic-slide-3.png"
+        }
+      ],
       "tech": [
         "SystemVerilog",
         "ASIC",
         "RTL"
       ],
-      "status": "in progress",
+      "status": "completed",
       "url": "https://github.com/SammySuliman/NTT-ASIC"
     },
     {

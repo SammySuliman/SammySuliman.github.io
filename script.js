@@ -109,7 +109,7 @@ function openProjectModal(index){
   const modal = ensureProjectModal();
   const title = projectTitle(project);
   const techTags = (project.tech || []).map(t => `<span class="project-tag">${escapeHtml(t)}</span>`).join('');
-  const screenshotModalTitles = ['zkPHIRE', 'The EM Algorithm in Information Geometry'];
+  const screenshotModalTitles = ['zkPHIRE', 'The EM Algorithm in Information Geometry', 'NTT ASIC'];
   const scrollTextTitles = ['The EM Algorithm in Information Geometry', 'AgileNavigator', 'Immersion.AI', 'BeamHear', 'Adversarial Sim'];
   const modalFitClass = `${screenshotModalTitles.includes(title) ? ' screenshot-contain-modal' : ''}${scrollTextTitles.includes(title) ? ' scroll-text-modal' : ''}`;
   const extraLinks = (project.extraLinks || []).map(link => `<a href="${link.url}" target="_blank" rel="noopener noreferrer" class="gold-button">${escapeHtml(link.label)}</a>`).join('');
