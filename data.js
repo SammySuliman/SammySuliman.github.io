@@ -57,8 +57,10 @@ window.PORTFOLIO_DATA = {
           "muted": false
         },
         {
-          "type": "image",
-          "src": "assets/beamhear-slide-2.png"
+          "type": "video",
+          "src": "assets/beamhear-video-2.mp4",
+          "poster": "assets/beamhear-project.jpg",
+          "muted": false
         }
       ],
       "tech": [
