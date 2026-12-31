@@ -68,7 +68,7 @@ window.PORTFOLIO_DATA = {
         "STM32",
         "DSP"
       ],
-      "status": "in progress",
+      "status": "completed",
       "url": "https://github.com/SammySuliman/BeamHear"
     },
     {
