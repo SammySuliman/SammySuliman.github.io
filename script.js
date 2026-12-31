@@ -110,7 +110,7 @@ function openProjectModal(index){
   const title = projectTitle(project);
   const techTags = (project.tech || []).map(t => `<span class="project-tag">${escapeHtml(t)}</span>`).join('');
   const screenshotModalTitles = ['zkPHIRE', 'The EM Algorithm in Information Geometry', 'NTT ASIC'];
-  const scrollTextTitles = ['The EM Algorithm in Information Geometry', 'AgileNavigator', 'Immersion.AI', 'BeamHear', 'Adversarial Sim'];
+  const scrollTextTitles = ['The EM Algorithm in Information Geometry', 'AgileNavigator', 'BeamHear', 'Adversarial Sim'];
   const modalFitClass = `${screenshotModalTitles.includes(title) ? ' screenshot-contain-modal' : ''}${scrollTextTitles.includes(title) ? ' scroll-text-modal' : ''}`;
   const extraLinks = (project.extraLinks || []).map(link => `<a href="${link.url}" target="_blank" rel="noopener noreferrer" class="gold-button">${escapeHtml(link.label)}</a>`).join('');
   modal.innerHTML = `<div class="additional-modal-panel${modalFitClass}" role="dialog" aria-modal="true" aria-label="${escapeHtml(title)} details"><button type="button" class="additional-modal-close" data-close-project-modal aria-label="Close project">×</button><div class="additional-modal-media">${projectModalMedia(project, index)}</div><div class="additional-modal-copy"><p class="text-accent-border uppercase tracking-[.18em] text-xs font-extrabold mb-2">Major Project</p><h3>${escapeHtml(title)}</h3><p>${escapeHtml(project.description || '')}</p><div class="detail-actions"><span class="project-tag">${escapeHtml(project.category || '')}</span>${techTags}${project.url ? `<a href="${project.url}" target="_blank" rel="noopener noreferrer" class="gold-button">View on GitHub</a>` : '<span></span>'}${extraLinks}</div></div></div>`;
@@ -264,7 +264,7 @@ function openAdditionalModal(index){
   clearTimeout(additionalResumeTimer);
   const modal = ensureAdditionalModal();
   const screenshotContainNames = ['Music Recommender System', 'ModAlg', 'PowerNap', 'ReducedGridSearchCV', 'SLAM Experiments'];
-  const additionalScrollTextNames = ['PowerNap', 'SLAM Experiments', 'Traffic Light LED Control'];
+  const additionalScrollTextNames = ['PowerNap', 'SLAM Experiments', 'Traffic Light LED Control', 'Immersion.AI'];
   const modalFitClass = `${screenshotContainNames.includes(item.name) ? ' screenshot-contain-modal' : ''}${item.name === 'ReducedGridSearchCV' ? ' reduced-grid-title-modal' : ''}${additionalScrollTextNames.includes(item.name) ? ' scroll-text-modal' : ''}`;
   const itemExtraLinks = (item.extraLinks || []).map(link => `<a href="${link.url}" target="_blank" rel="noopener noreferrer" class="gold-button">${escapeHtml(link.label)}</a>`).join('');
   modal.innerHTML = `<div class="additional-modal-panel${modalFitClass}" role="dialog" aria-modal="true" aria-label="${escapeHtml(item.name)} details"><button type="button" class="additional-modal-close" data-close-additional-modal aria-label="Close project">×</button><div class="additional-modal-media">${additionalModalMedia(item, selectedAdditionalIndex)}</div><div class="additional-modal-copy"><p class="text-accent-border uppercase tracking-[.18em] text-xs font-extrabold mb-2">Additional Project</p><h3>${escapeHtml(item.name)}</h3><p>${escapeHtml(item.detail || item.description || '')}</p><div class="detail-actions"><span class="project-tag">${escapeHtml(item.language || '')}</span>${item.url ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer" class="gold-button">View on GitHub</a>` : '<span></span>'}${itemExtraLinks}</div></div></div>`;

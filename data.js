@@ -100,21 +100,6 @@ window.PORTFOLIO_DATA = {
       "url": "https://github.com/SammySuliman/NTT-ASIC"
     },
     {
-      "id": "immersion",
-      "title": "Immersion.AI",
-      "category": "AI Education",
-      "description": "Developing a voice-based chatbot to immerse language learners in a second language through code-switching.\n\nSo far, I have successfully fine-tuned an mBART model on a bilingual custom dataset and deployed on my AWS server, as well as developed the eventual user interface. This project is on hold for now, but I look forward to resuming work on it shortly, once I have more avaliable time.",
-      "image": "assets/immersion-ai-thumbnail.png",
-      "modalVideo": "assets/immersion-ai-video.mp4",
-      "tech": [
-        "Python",
-        "mBART",
-        "AWS"
-      ],
-      "status": "in progress",
-      "url": "https://github.com/SammySuliman/immersion"
-    },
-    {
       "id": "adverserial-sim",
       "title": "Adversarial Sim",
       "category": "Robotics / Reinforcement Learning",
@@ -174,6 +159,22 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "additional": [
+    {
+      "id": "immersion",
+      "name": "Immersion.AI",
+      "category": "AI Education",
+      "language": "Python / mBART / AWS",
+      "description": "Developing a voice-based chatbot to immerse language learners in a second language through code-switching.\n\nSo far, I have successfully fine-tuned an mBART model on a bilingual custom dataset and deployed on my AWS server, as well as developed the eventual user interface. This project is on hold for now, but I look forward to resuming work on it shortly, once I have more avaliable time.",
+      "image": "assets/immersion-ai-thumbnail.png",
+      "modalVideo": "assets/immersion-ai-video.mp4",
+      "tech": [
+        "Python",
+        "mBART",
+        "AWS"
+      ],
+      "status": "on hold",
+      "url": "https://github.com/SammySuliman/immersion"
+    },
     {
       "name": "zkPHIRE",
       "description": "This repository implements and verifies a programmable FPGA accelerator for one SumCheck round over the BN254 scalar field. The design follows the zkPHIRE paper's SumCheck datapath: table-pair reads, affine extension, product-lane multiplication, accumulation into a univariate round polynomial, and challenge-based table update.",
