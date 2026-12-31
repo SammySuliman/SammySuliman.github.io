@@ -173,6 +173,10 @@ window.PORTFOLIO_DATA = {
           "src": "assets/so101-sim2real-2x.mp4",
           "poster": "assets/so101-sim2real-2x-poster.jpg",
           "muted": false
+        },
+        {
+          "type": "pdf",
+          "src": "assets/RL_Project_Report.pdf"
         }
       ],
       "tech": [

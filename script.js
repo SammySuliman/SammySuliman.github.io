@@ -72,6 +72,9 @@ function mediaObjectMarkup(media, title, active=false, project={}){
     const mutedAttr = media.muted === false ? '' : 'muted';
     return `<div class="project-slideshow-item ${activeClass}" data-project-slide-item><video class="additional-modal-video" src="${src}" ${active ? 'autoplay' : ''} ${mutedAttr} playsinline controls preload="auto" poster="${poster}"></video><button type="button" class="additional-replay-button" data-replay-additional-video hidden>Replay</button></div>`;
   }
+  if(type === 'pdf') {
+    return `<div class="project-slideshow-item ${activeClass}" data-project-slide-item><iframe class="additional-modal-pdf" src="${src}" title="${escapeHtml(title)} report"></iframe></div>`;
+  }
   return `<div class="project-slideshow-item ${activeClass}" data-project-slide-item><img src="${src}" alt="${escapeHtml(title)} image"></div>`;
 }
 
