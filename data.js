@@ -100,25 +100,34 @@ window.PORTFOLIO_DATA = {
       "url": "https://github.com/SammySuliman/NTT-ASIC"
     },
     {
-      "id": "adverserial-sim",
-      "title": "Adversarial Sim",
-      "category": "Robotics / Reinforcement Learning",
-      "description": "Helping a 3D excavator find the optimal path to goal while avoiding all obstacles using reinforcement learning.\n\nSo far, I have validated the first part with a 2D representation of an excavator using a genetic algorithm, demoed in PyGame. Stay tuned.",
-      "image": "assets/adverserial-sim-thumbnail.jpg",
+      "id": "so101-surgical-simulator",
+      "title": "SO-101 Surgical Simulator",
+      "category": "Robotics / Simulation",
+      "description": "Designed a simulation of a 6 DOF arm in IsaacSim performing a surgical removal of a skin-deep lesion from a human hand by tracing a circular pre-op marking around the lesion with a scalpel, using Model Predictive Contouring Control (MPCC) to optimize path planning around the pre-op marking. I deployed the model in real life on a SO-101 arm with a blunt marker standing in for a scalpel.",
+      "image": "assets/so101-surgical-simulator.png",
       "modalMedia": [
         {
+          "type": "image",
+          "src": "assets/so101-surgical-simulator.png"
+        },
+        {
           "type": "video",
-          "src": "assets/adverserial-sim-video.mp4",
-          "poster": "assets/adverserial-sim-thumbnail.jpg"
+          "src": "assets/so101-sim2real-2x.mp4",
+          "poster": "assets/so101-sim2real-2x-poster.jpg",
+          "muted": false
+        },
+        {
+          "type": "pdf",
+          "src": "assets/RL_Project_Report.pdf"
         }
       ],
       "tech": [
-        "Python",
-        "PyGame",
-        "Reinforcement Learning"
+        "Isaac Sim",
+        "MPCC",
+        "SO-101"
       ],
-      "status": "in progress",
-      "url": "https://github.com/SammySuliman/adversarial-sim"
+      "status": "completed",
+      "url": "https://github.com/SammySuliman/SO101_Surgical_Sim"
     },
     {
       "id": "em-info-geometry",
@@ -156,36 +165,6 @@ window.PORTFOLIO_DATA = {
           "url": "https://github.com/SammySuliman/geomstats/tree/sammy"
         }
       ]
-    },
-    {
-      "id": "so101-surgical-simulator",
-      "title": "SO-101 Surgical Simulator",
-      "category": "Robotics / Simulation",
-      "description": "Designed a simulation of a 6 DOF arm in IsaacSim performing a surgical removal of a skin-deep lesion from a human hand by tracing a circular pre-op marking around the lesion with a scalpel, using Model Predictive Contouring Control (MPCC) to optimize path planning around the pre-op marking. I deployed the model in real life on a SO-101 arm with a blunt marker standing in for a scalpel.",
-      "image": "assets/so101-surgical-simulator.png",
-      "modalMedia": [
-        {
-          "type": "image",
-          "src": "assets/so101-surgical-simulator.png"
-        },
-        {
-          "type": "video",
-          "src": "assets/so101-sim2real-2x.mp4",
-          "poster": "assets/so101-sim2real-2x-poster.jpg",
-          "muted": false
-        },
-        {
-          "type": "pdf",
-          "src": "assets/RL_Project_Report.pdf"
-        }
-      ],
-      "tech": [
-        "Isaac Sim",
-        "MPCC",
-        "SO-101"
-      ],
-      "status": "completed",
-      "url": "https://github.com/SammySuliman/SO101_Surgical_Sim"
     }
   ],
   "additional": [
@@ -204,6 +183,23 @@ window.PORTFOLIO_DATA = {
       ],
       "status": "on hold",
       "url": "https://github.com/SammySuliman/immersion"
+    },
+    {
+      "name": "Adversarial Sim",
+      "category": "Robotics / Reinforcement Learning",
+      "description": "Helping a 3D excavator find the optimal path to goal while avoiding all obstacles using reinforcement learning.\n\nSo far, I have validated the first part with a 2D representation of an excavator using a genetic algorithm, demoed in PyGame. Stay tuned.",
+      "image": "assets/adverserial-sim-thumbnail.jpg",
+      "modalMedia": [
+        {
+          "type": "video",
+          "src": "assets/adverserial-sim-video.mp4",
+          "poster": "assets/adverserial-sim-thumbnail.jpg"
+        }
+      ],
+      "language": "Python / PyGame / Reinforcement Learning",
+      "url": "https://github.com/SammySuliman/adversarial-sim",
+      "status": "in progress",
+      "detail": "Helping a 3D excavator find the optimal path to goal while avoiding all obstacles using reinforcement learning.\n\nSo far, I have validated the first part with a 2D representation of an excavator using a genetic algorithm, demoed in PyGame. Stay tuned."
     },
     {
       "name": "zkPHIRE",
@@ -366,21 +362,6 @@ window.PORTFOLIO_DATA = {
       "url": "https://github.com/SammySuliman/mechatronics-projects/tree/assignment8",
       "status": "completed",
       "detail": "Uses a potentiometer to control a servo motor, mapping analog input position to servo angle for a basic mechatronic control interface."
-    },
-    {
-      "name": "Music Recommender System",
-      "description": "A Dockerized recommendation system for music listeners.",
-      "image": "assets/music-recommender-1.png",
-      "modalImages": [
-        "assets/music-recommender-1.png",
-        "assets/music-recommender-2.png",
-        "assets/music-recommender-3.png",
-        "assets/music-recommender-4.png"
-      ],
-      "language": "Jupyter Notebook",
-      "url": "https://github.com/SammySuliman/Music-Recommender-System",
-      "status": "completed",
-      "detail": "Dockerized recommendation system for music listeners."
     },
     {
       "name": "PowerNap",
