@@ -156,6 +156,20 @@ window.PORTFOLIO_DATA = {
           "url": "https://github.com/SammySuliman/geomstats/tree/sammy"
         }
       ]
+    },
+    {
+      "id": "so101-surgical-simulator",
+      "title": "SO-101 Surgical Simulator",
+      "category": "Robotics / Simulation",
+      "description": "Designed a simulation of a 6 DOF arm in IsaacSim performing a surgical removal of a skin-deep lesion from a human hand by tracing a circular pre-op marking around the lesion with a scalpel, using Model Predictive Contouring Control (MPCC) to optimize path planning around the pre-op marking. I deployed the model in real life on a SO-101 arm with a blunt marker standing in for a scalpel.",
+      "image": "assets/so101-surgical-simulator.png",
+      "tech": [
+        "Isaac Sim",
+        "MPCC",
+        "SO-101"
+      ],
+      "status": "completed",
+      "url": "https://github.com/SammySuliman/SO101_Surgical_Sim"
     }
   ],
   "additional": [

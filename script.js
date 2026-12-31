@@ -109,8 +109,8 @@ function openProjectModal(index){
   const modal = ensureProjectModal();
   const title = projectTitle(project);
   const techTags = (project.tech || []).map(t => `<span class="project-tag">${escapeHtml(t)}</span>`).join('');
-  const screenshotModalTitles = ['zkPHIRE', 'The EM Algorithm in Information Geometry', 'NTT ASIC'];
-  const scrollTextTitles = ['The EM Algorithm in Information Geometry', 'AgileNavigator', 'BeamHear', 'Adversarial Sim'];
+  const screenshotModalTitles = ['zkPHIRE', 'The EM Algorithm in Information Geometry', 'NTT ASIC', 'SO-101 Surgical Simulator'];
+  const scrollTextTitles = ['The EM Algorithm in Information Geometry', 'AgileNavigator', 'BeamHear', 'Adversarial Sim', 'SO-101 Surgical Simulator'];
   const modalFitClass = `${screenshotModalTitles.includes(title) ? ' screenshot-contain-modal' : ''}${scrollTextTitles.includes(title) ? ' scroll-text-modal' : ''}`;
   const extraLinks = (project.extraLinks || []).map(link => `<a href="${link.url}" target="_blank" rel="noopener noreferrer" class="gold-button">${escapeHtml(link.label)}</a>`).join('');
   modal.innerHTML = `<div class="additional-modal-panel${modalFitClass}" role="dialog" aria-modal="true" aria-label="${escapeHtml(title)} details"><button type="button" class="additional-modal-close" data-close-project-modal aria-label="Close project">×</button><div class="additional-modal-media">${projectModalMedia(project, index)}</div><div class="additional-modal-copy"><p class="text-accent-border uppercase tracking-[.18em] text-xs font-extrabold mb-2">Major Project</p><h3>${escapeHtml(title)}</h3><p>${escapeHtml(project.description || '')}</p><div class="detail-actions"><span class="project-tag">${escapeHtml(project.category || '')}</span>${techTags}${project.url ? `<a href="${project.url}" target="_blank" rel="noopener noreferrer" class="gold-button">View on GitHub</a>` : '<span></span>'}${extraLinks}</div></div></div>`;
