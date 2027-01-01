@@ -198,7 +198,7 @@ window.PORTFOLIO_DATA = {
       ],
       "language": "Python / PyGame / Reinforcement Learning",
       "url": "https://github.com/SammySuliman/adversarial-sim",
-      "status": "in progress",
+      "status": "on hold",
       "detail": "Helping a 3D excavator find the optimal path to goal while avoiding all obstacles using reinforcement learning.\n\nSo far, I have validated the first part with a 2D representation of an excavator using a genetic algorithm, demoed in PyGame. Stay tuned."
     },
     {
