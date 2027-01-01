@@ -496,11 +496,6 @@ window.PORTFOLIO_DATA = {
           "description": "I developed a simulation in IsaacSim for a 6 DOF surgical simulator, running code to perform optimal control algorithms within the simulation environment."
         },
         {
-          "name": "Gazebo",
-          "imageUrl": "assets/gazebo-logo.webp",
-          "description": "I use Gazebo for testing 3D SLAM and integrating simulated sensor workflows."
-        },
-        {
           "name": "RealSense",
           "imageUrl": "https://realsenseai.com/wp-content/uploads/2025/07/D435i.png",
           "description": "Used the RealSense camera to validate and correct bugs in YOLO-based CV pipeline for NYU Ultraviolet."
@@ -570,6 +565,11 @@ window.PORTFOLIO_DATA = {
       "title": "Design\n& Fabrication",
       "cardImageUrl": "https://api.iconify.design/mdi/printer-3d-nozzle-outline.svg",
       "items": [
+        {
+          "name": "Autodesk Fusion",
+          "imageUrl": "assets/autodesk-fusion.png",
+          "description": "I learned how to CAD on the Autodesk platform, and used it extensively in an academic context, including to design a hip replacement based on a given patient's anatomical specifications."
+        },
         {
           "name": "OnShape CAD",
           "imageUrl": "assets/onshape-logo.svg",
