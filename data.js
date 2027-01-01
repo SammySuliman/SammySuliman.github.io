@@ -461,6 +461,11 @@ window.PORTFOLIO_DATA = {
           "description": "I have used ROS2 extensively, first in my prior role as a Robotics Software Engineer, and currently on the NYU Ultraviolet RoboMaster team to integrate data from different sensors, run SLAM workflows, process TF frames, and more."
         },
         {
+          "name": "SO-101 Arm",
+          "imageUrl": "assets/so101-arm.png",
+          "description": "I implemented my IsaacSim-based surgical simulator in real life on a SO-101 arm, validating movement limits and controlling each joint through LeRobot, HuggingFace's physical AI library."
+        },
+        {
           "name": "SUMO",
           "imageUrl": "assets/sumo-logo.webp",
           "description": "I used SUMO during my internships in the national security sector to model traffic flow across land border ports under various vehicle densities, and simulate the effect of different traffic configurations."
