@@ -510,7 +510,7 @@ window.PORTFOLIO_DATA = {
         },
         {
           "name": "Caravel",
-          "description": "Turned a hardened NTT accelerator into a complete Caravel user project by integrating the ntt_engine_256 accelerator and Wishbone bridge inside user_project_wrapper, including control, power, macro interfaces, and placement. Built hierarchical timing and signoff infrastructure for a custom Sky130 SRAM, including parasitic extraction, SPEFs, macro mapping, and multi-corner caravel-sta analysis. Also completed Caravel/ChipFoundry precheck and physical verification across DRC, wrapper consistency, XOR, GPIO configuration, LVS/OEB extraction, and GDS/netlist consistency, while diagnosing timing and extraction-runtime issues in the OpenRAM hierarchy."
+          "description": "Turned a hardened NTT accelerator into a complete Caravel user project by integrating the ntt_engine_256 accelerator and Wishbone bridge inside user_project_wrapper, including control, power, macro interfaces, and placement."
         }
       ]
     },
