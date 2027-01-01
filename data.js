@@ -491,6 +491,11 @@ window.PORTFOLIO_DATA = {
           "description": "I've used RViz throughout my different experiences in robotics in order to visualize raw streaming data from my various LiDAR units."
         },
         {
+          "name": "IsaacSim",
+          "imageUrl": "assets/isaacsim.png",
+          "description": "I developed a simulation in IsaacSim for a 6 DOF surgical simulator, running code to perform optimal control algorithms within the simulation environment."
+        },
+        {
           "name": "Gazebo",
           "imageUrl": "assets/gazebo-logo.webp",
           "description": "I use Gazebo for testing 3D SLAM and integrating simulated sensor workflows."
