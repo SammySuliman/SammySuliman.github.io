@@ -133,7 +133,7 @@ window.PORTFOLIO_DATA = {
       "id": "em-info-geometry",
       "title": "The EM Algorithm in Information Geometry",
       "category": "Mathematics",
-      "description": "To complete my Bachelors degree in Applied Mathematics, I studied the use of ideas from the field of Riemannian geometry to solve applied problems in statistics under the supervision of Dr. Gunhee Cho, a field known as information geometry. As part of my work on this thesis, I became the first to implement a novel approach to natural gradient descent based on ideas presented by Dr. Van Sang at the University of Tokyo and submitted my work for consideration for inclusion into the Geomstats library for computations on manifolds being developed by the Geometric Intelligence Lab in the Electrical & Computer Engineering Department at UCSB. For my efforts on this thesis I received the award of Distinction in the Major upon graduation.",
+      "description": "To complete my Bachelor's degree in Applied Mathematics, I studied the use of ideas from the field of Riemannian geometry to solve applied problems in statistics under the supervision of Dr. Gunhee Cho, a field known as information geometry. As part of my work on this thesis, I became the first to implement a novel approach to natural gradient descent based on ideas presented by Dr. Van Sang at the University of Tokyo and submitted my work for consideration for inclusion into the Geomstats library for computations on manifolds being developed by the Geometric Intelligence Lab in the Electrical & Computer Engineering Department at UCSB. For my efforts on this thesis I received the award of Distinction in the Major upon graduation.",
       "cardTags": [
         "Senior Thesis"
       ],
@@ -157,7 +157,7 @@ window.PORTFOLIO_DATA = {
       "url": "https://github.com/SammySuliman/The-EM-Algorithm-in-Information-Geometry",
       "extraLinks": [
         {
-          "label": "Read on arXiV",
+          "label": "Read on arXiv",
           "url": "https://arxiv.org/abs/2406.15398"
         },
         {
@@ -268,7 +268,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       "name": "SLAM Experiments",
-      "description": "This is work that I did when I was first trying to understand what SLAM was for my first role in robotics. I expanded an existing 2D EKF-SLAM implementation into 3D, and fine-tuned the PointNetClassifier model to distinguish between LiDAR point clouds representing undisturbed earth and heaped raw material.\n\nThe ideal workflow is that the 3D EKF-SLAM will be able to localize the agent using LiDAR data and extract the point clouds of interests which can be classified as being part of the \"ground\" or \"mounds\" by the PointNetClassiifer.",
+      "description": "This is work that I did when I was first trying to understand what SLAM was for my first role in robotics. I expanded an existing 2D EKF-SLAM implementation into 3D, and fine-tuned the PointNetClassifier model to distinguish between LiDAR point clouds representing undisturbed earth and heaped raw material.\n\nThe ideal workflow is that the 3D EKF-SLAM will be able to localize the agent using LiDAR data and extract point clouds of interest, which can be classified as being part of the \"ground\" or \"mounds\" by the PointNetClassifier.",
       "image": "assets/slam-experiments-1.png",
       "modalImages": [
         "assets/slam-experiments-1.png",
@@ -277,7 +277,7 @@ window.PORTFOLIO_DATA = {
       "language": "Python / SLAM",
       "url": "https://github.com/SammySuliman/SLAM/tree/main",
       "status": "completed",
-      "detail": "This is work that I did when I was first trying to understand what SLAM was for my first role in robotics. I expanded an existing 2D EKF-SLAM implementation into 3D, and fine-tuned the PointNetClassifier model to distinguish between LiDAR point clouds representing undisturbed earth and heaped raw material.\n\nThe ideal workflow is that the 3D EKF-SLAM will be able to localize the agent using LiDAR data and extract the point clouds of interests which can be classified as being part of the \"ground\" or \"mounds\" by the PointNetClassiifer."
+      "detail": "This is work that I did when I was first trying to understand what SLAM was for my first role in robotics. I expanded an existing 2D EKF-SLAM implementation into 3D, and fine-tuned the PointNetClassifier model to distinguish between LiDAR point clouds representing undisturbed earth and heaped raw material.\n\nThe ideal workflow is that the 3D EKF-SLAM will be able to localize the agent using LiDAR data and extract point clouds of interest, which can be classified as being part of the \"ground\" or \"mounds\" by the PointNetClassifier."
     },
     {
       "name": "Serial Mode Cycling Blinker",
@@ -342,7 +342,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       "name": "ReducedGridSearchCV",
-      "description": "Scripted an open-source Python package to improve scikit-learn's GridSearchCV algorithm for use in training my ML models that operates in less than half of the time as GridSsearchCV with almost equal performance.",
+      "description": "Scripted an open-source Python package to improve scikit-learn's GridSearchCV algorithm for use in training my ML models that operates in less than half the time of GridSearchCV with almost equal performance.",
       "image": "assets/reduced-grid-search-cv-flowchart.png",
       "modalMedia": [
         {
@@ -362,7 +362,7 @@ window.PORTFOLIO_DATA = {
       "language": "Python",
       "url": "https://github.com/SammySuliman/ReducedGridSearchCV",
       "status": "completed",
-      "detail": "Scripted an open-source Python package to improve scikit-learn's GridSearchCV algorithm for use in training my ML models that operates in less than half of the time as GridSsearchCV with almost equal performance.",
+      "detail": "Scripted an open-source Python package to improve scikit-learn's GridSearchCV algorithm for use in training my ML models that operates in less than half the time of GridSearchCV with almost equal performance.",
       "extraLinks": [
         {
           "label": "Install from PyPi",
@@ -400,7 +400,7 @@ window.PORTFOLIO_DATA = {
         {
           "name": "SQL",
           "imageUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg",
-          "description": "I learned SQL as part of my degree in Data Science. Nowadays, I mostly use SQL-esque functionality in pandas to sort, classify, and orgnaize data for machine learning purposes."
+          "description": "I learned SQL as part of my degree in Data Science. Nowadays, I mostly use SQL-esque functionality in pandas to sort, classify, and organize data for machine learning purposes."
         },
         {
           "name": "MATLAB",
@@ -476,7 +476,7 @@ window.PORTFOLIO_DATA = {
         {
           "name": "SO-101 Arm",
           "imageUrl": "assets/so101-arm.png",
-          "description": "I implemented my IsaacSim-based surgical simulator in real life on a SO-101 arm, validating movement limits and controlling each joint through LeRobot, HuggingFace's physical AI library."
+          "description": "I implemented my IsaacSim-based surgical simulator in real life on a SO-101 arm, validating movement limits and controlling each joint through LeRobot, Hugging Face's physical AI library."
         },
         {
           "name": "Odin1",
@@ -584,9 +584,9 @@ window.PORTFOLIO_DATA = {
           "description": "I learned how to CAD on the Autodesk platform, and used it extensively in an academic context, including to design a hip replacement based on a given patient's anatomical specifications."
         },
         {
-          "name": "OnShape CAD",
+          "name": "Onshape CAD",
           "imageUrl": "assets/onshape-logo.svg",
-          "description": "I used OnShape to design a 3D model of an excavator's bucket for use in 3D simulations, and to design a chassis for a small, powered model car."
+          "description": "I used Onshape to design a 3D model of an excavator's bucket for use in 3D simulations, and to design a chassis for a small, powered model car."
         },
         {
           "name": "Bambu Printer",
