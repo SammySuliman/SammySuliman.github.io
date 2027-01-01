@@ -210,12 +210,16 @@ window.PORTFOLIO_DATA = {
           "type": "video",
           "src": "assets/doseday-demo.MOV",
           "muted": false
+        },
+        {
+          "type": "image",
+          "src": "assets/doseday-three-picks-wrist-cam.gif"
         }
       ],
       "language": "Python / Viam / YOLO",
       "url": "https://github.com/TheApexWu/doseday/tree/dev",
-      "status": "in progress",
-      "detail": "A Viam-integrated pill-sorting project using a robot arm, computer vision, and YOLO-based pill detection."
+      "status": "completed",
+      "detail": "A Viam-integrated pill-sorting project using a robot arm, computer vision, and YOLO-based pill detection. Winner, Physical AI track (3percent Civic AI Hackathon, NYC 2026)."
     },
     {
       "name": "Adversarial Sim",
