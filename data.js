@@ -200,11 +200,11 @@ window.PORTFOLIO_DATA = {
     {
       "name": "Doseday",
       "description": "A Viam-integrated pill-sorting project using a robot arm, computer vision, and YOLO-based pill detection.",
-      "image": "assets/doseday-yolo-pills.jpg",
+      "image": "assets/doseday-yolo-pills.png",
       "modalMedia": [
         {
           "type": "image",
-          "src": "assets/doseday-yolo-pills.jpg"
+          "src": "assets/doseday-yolo-pills.png"
         },
         {
           "type": "video",
