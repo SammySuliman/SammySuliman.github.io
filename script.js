@@ -439,7 +439,7 @@ function setSkillGroup(groupId){
   skillsGrid.classList.add('is-transitioning');
   setTimeout(() => {
     const maxCount = Math.max(...skillGroups.map(g => g.items.length));
-    const cards = group.items.map((item, index) => `<article class="skill-detail-card" style="transition-delay:${index * 38}ms"><div class="skill-detail-heading"><img src="${item.imageUrl}" alt="${item.name} logo"><h3>${item.name}</h3></div><p>${item.description}</p></article>`);
+    const cards = group.items.map((item, index) => `<article class="skill-detail-card" style="transition-delay:${index * 38}ms"><div class="skill-detail-heading">${item.imageUrl ? `<img src="${item.imageUrl}" alt="${item.name} logo">` : ''}<h3>${item.name}</h3></div><p>${item.description}</p></article>`);
     for(let i = group.items.length; i < maxCount; i++) cards.push('<div aria-hidden="true"></div>');
     skillsGrid.innerHTML = cards.join('');
     requestAnimationFrame(() => skillsGrid.classList.remove('is-transitioning'));
