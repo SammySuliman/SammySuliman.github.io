@@ -330,12 +330,16 @@ window.PORTFOLIO_DATA = {
     {
       "name": "ReducedGridSearchCV",
       "description": "Scripted an open-source Python package to improve scikit-learn's GridSearchCV algorithm for use in training my ML models that operates in less than half of the time as GridSsearchCV with almost equal performance.",
-      "image": "assets/reduced-grid-search-cv-thumbnail.jpg",
+      "image": "assets/reduced-grid-search-cv-flowchart.png",
       "modalMedia": [
+        {
+          "type": "image",
+          "src": "assets/reduced-grid-search-cv-flowchart.png"
+        },
         {
           "type": "video",
           "src": "assets/reduced-grid-search-cv-video.mp4",
-          "poster": "assets/reduced-grid-search-cv-thumbnail.jpg"
+          "poster": "assets/reduced-grid-search-cv-flowchart.png"
         },
         {
           "type": "image",
