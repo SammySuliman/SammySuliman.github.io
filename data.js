@@ -198,6 +198,26 @@ window.PORTFOLIO_DATA = {
       "detail": "Designed a hip replacement model, including femoral stem, head, acetabular liner and cup after extracting patient-specific dimensions from an existing femur CAD model, conducting literature search to find material and design requirements used in the field."
     },
     {
+      "name": "Doseday",
+      "description": "A Viam-integrated pill-sorting project using a robot arm, computer vision, and YOLO-based pill detection.",
+      "image": "assets/doseday-yolo-pills.jpg",
+      "modalMedia": [
+        {
+          "type": "image",
+          "src": "assets/doseday-yolo-pills.jpg"
+        },
+        {
+          "type": "video",
+          "src": "assets/doseday-demo.MOV",
+          "muted": false
+        }
+      ],
+      "language": "Python / Viam / YOLO",
+      "url": "https://github.com/TheApexWu/doseday/tree/dev",
+      "status": "in progress",
+      "detail": "A Viam-integrated pill-sorting project using a robot arm, computer vision, and YOLO-based pill detection."
+    },
+    {
       "name": "Adversarial Sim",
       "category": "Robotics / Reinforcement Learning",
       "description": "Helping a 3D excavator find the optimal path to goal while avoiding all obstacles using reinforcement learning.\n\nSo far, I have validated the first part with a 2D representation of an excavator using a genetic algorithm, demoed in PyGame. Stay tuned.",
