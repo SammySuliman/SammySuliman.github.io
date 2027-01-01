@@ -408,7 +408,7 @@ window.PORTFOLIO_DATA = {
       "items": [
         {
           "name": "AWS",
-          "imageUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg",
+          "imageUrl": "assets/aws-logo.webp",
           "description": "I deployed the first version of my immersion.AI language learning app to a t3.medium server on an AWS EC2 instance."
         },
 
