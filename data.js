@@ -185,6 +185,19 @@ window.PORTFOLIO_DATA = {
       "url": "https://github.com/SammySuliman/immersion"
     },
     {
+      "name": "Hip Replacement Model",
+      "description": "Designed a hip replacement model, including femoral stem, head, acetabular liner and cup after extracting patient-specific dimensions from an existing femur CAD model, conducting literature search to find material and design requirements used in the field.",
+      "image": "assets/hip-replacement-1.webp",
+      "modalImages": [
+        "assets/hip-replacement-1.webp",
+        "assets/hip-replacement-2.webp",
+        "assets/hip-replacement-3.webp"
+      ],
+      "language": "Autodesk Fusion / CAD",
+      "status": "completed",
+      "detail": "Designed a hip replacement model, including femoral stem, head, acetabular liner and cup after extracting patient-specific dimensions from an existing femur CAD model, conducting literature search to find material and design requirements used in the field."
+    },
+    {
       "name": "Adversarial Sim",
       "category": "Robotics / Reinforcement Learning",
       "description": "Helping a 3D excavator find the optimal path to goal while avoiding all obstacles using reinforcement learning.\n\nSo far, I have validated the first part with a 2D representation of an excavator using a genetic algorithm, demoed in PyGame. Stay tuned.",
